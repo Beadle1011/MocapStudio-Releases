@@ -2,9 +2,11 @@
 
 Turn a video of one person into a motion you can edit, preview and play in VR HOT. Studio processes your footage on your PC.
 
-**[Download Community Beta 3.1 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.3.1)** · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
+**[Download Community Beta 4 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.4)** · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
 
-Choose **MocapStudio-b3.1.zip** under Assets. The automatically generated source archives only contain the files in this release repository.
+Choose **MSb4.zip** under Assets. The automatically generated source archives only contain the files in this release repository.
+
+Beta 4 adds right-click menus, snapping, looping, repeat and trim tools. For live mixing and saved performances, install the included mod and open **Layers** or **Timelines** in Control. See the [release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.4) for shortcuts, optional voice requirements and a known secondary-physics issue.
 
 ## Before you start
 
@@ -16,7 +18,7 @@ Choose **MocapStudio-b3.1.zip** under Assets. The automatically generated source
 
 ## Your first motion
 
-1. Extract the whole ZIP into a short folder such as `C:\Mocap`. Open `VIDEO_GUIDE.html` and run `Setup.exe`.
+1. Extract the whole ZIP into a short folder such as `C:\Mocap4`. Open `VIDEO_GUIDE.html` and run `Setup.exe`.
 2. In **New capture**, choose 5–15 seconds of well-lit footage. Keep the performer's head, hands and feet in view. A steady camera and a continuous shot help.
 3. Choose **Create motion** and follow progress in **Processing queue**. Open the result in **My motions** to review the body, face and speech.
 4. For game playback, follow `VRHOT-Mod/README.txt` and choose **Install in VR HOT**.
