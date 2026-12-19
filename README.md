@@ -2,13 +2,13 @@
 
 Turn a video of one person into a motion you can edit, preview and play in VR HOT. Studio processes your footage on your PC.
 
-**[Download Community Beta 5 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.5)** · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
+**[Download Community Beta 6 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.6)** · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
 
-Choose **MSb5.zip** under Assets. The automatically generated source archives only contain the files in this release repository.
+Choose **MSb6.zip** under Assets. The automatically generated source archives only contain the files in this release repository.
 
-Beta 5 adds character sound rules and an optional two-NPC conversation mode. The updated mod also addresses NPCs leaving the floor after a dance. See the [release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.5) for the tests and limitations.
+**Already using Studio?** Finish captures and close Studio. Extract Beta 6 separately, run the new **Setup.exe** and choose **Upgrade Mocap Studio**. If your install is missing, use **Browse** to select the old app folder. Keep your own backups. Your work and compatible models stay in place. Run **Check setup** to confirm.
 
-If upgrading, install in a fresh folder and keep your earlier captures. Update the game mod with VR HOT closed. For the optional desktop duet, follow `NPC-Duet/README.txt` to set up local Ollama, Python and Windows voices.
+Beta 6 checks for updates daily at launch and asks before downloading. Use the installed Setup.exe to check manually or switch off automatic checks. See the [release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.6) for details. For the optional desktop duet, follow `NPC-Duet/README.txt`.
 
 ## Before you start
 
@@ -20,7 +20,7 @@ If upgrading, install in a fresh folder and keep your earlier captures. Update t
 
 ## Your first motion
 
-1. Extract the whole ZIP into a short folder such as `C:\Mocap5`. Open `VIDEO_GUIDE.html` and run `Setup.exe`.
+1. Extract the whole ZIP into a short folder such as `C:\Mocap6`. Open `VIDEO_GUIDE.html` and run `Setup.exe`.
 2. In **New capture**, choose 5–15 seconds of well-lit footage. Keep the performer's head, hands and feet in view. A steady camera and a continuous shot help.
 3. Choose **Create motion** and follow progress in **Processing queue**. Open the result in **My motions** to review the body, face and speech.
 4. For game playback, follow `VRHOT-Mod/README.txt` and choose **Install in VR HOT**.
