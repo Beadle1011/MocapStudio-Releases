@@ -2,25 +2,33 @@
 
 Turn a video of one person into a motion you can edit, preview and play in VR HOT. Studio processes your footage on your PC.
 
-**[Download Community Beta 6.1 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.6.1/MSb6.1.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.6.1/MSb6.1.zip.sha256) · [Release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.6.1) · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
+**[Download Community Beta 7 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7/MSb7.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7/MSb7.zip.sha256) · [Release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.7) · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
 
-**You no longer need to install Living Actor separately.** The `MSb6.1.zip` download includes the PhotoBooth game mod, MelonLoader 0.7.3 x64 archive and Personality Lab service for Control. Use **Setup → 4 Export and preview** to install the mod and, if you want AI or speech, connect the service. Installing or updating Studio alone leaves your game folder untouched.
+**You no longer need to install Living Actor separately.** The `MSb7.zip` download includes the PhotoBooth game mod, MelonLoader 0.7.3 x64 archive and Personality Lab service for Control. Use **Setup → 4 Export and preview** to install the mod and, if you want AI or speech, connect the service. Installing or updating Studio alone leaves your game folder untouched.
 
 > **Coming from Living Actor?** Stop the old Personality Lab before switching. Start VR HOT normally through Steam in desktop or VR mode. An old Living Actor shortcut can put its older DLL back every time you launch. Retire that shortcut. If you must use an older launcher, add `-SkipInstall` to its command.
+
+## What's new
+
+- **Studio contacts** let you mark a time range, drag a target in 3D, rotate the hand and try the movement on a stand-in. Hand fitting and finger adjustments help keep contact as the character moves. Save a timeline to retain live targets. Flat clips cannot follow another character.
+- **Control → Move → Align** lets you line up points, adjust In / Out by up to 100 mm and change hip height by up to 50 mm. Keep aligned follows the entry as it turns. The Extra depth limit is now 300 mm.
+- **Player thrust range (T)** in Move sets the desktop player's travel to 30–150 mm each way. Cycle T steps through the four levels and off. Game default restores the original range. Physics affects the actual travel.
+- **Preview calibration** reads joint and collision settings from your game. After preparing character preview, load one female NPC in VR HOT, choose **Calibrate physics** on Setup step 4 and reopen the motion. Repeat after game updates if secondary motion is missing.
+- **Extra NPC playback** uses an isolated rig for native animations. Body collisions pause during that playback and resume on stop.
 
 ## Install or upgrade
 
 Finish any captures, back up important work and close Studio and VR HOT.
 
-- **Beta 6 users** can open the installed **Setup.exe → Check for updates**. Studio also checks daily at launch and asks before downloading. You can turn off these checks in Setup.
-- **For earlier betas or manual updates**, use the ZIP above. Extract it to a separate short folder such as `C:\Mocap61`, run the new **Setup.exe**, select the existing Studio folder and choose **Upgrade Mocap Studio**. Use **Browse** if needed. Your projects, captures, settings and compatible models stay in place. Run **Check setup** after upgrading.
-- **For a first install**, extract the entire ZIP to a short folder such as `C:\Mocap61`, run **Setup.exe** and choose a new installation folder. Follow [Capture from video](#capture-from-video) for the tools and models. Use **MSb6.1.zip** under Assets. GitHub’s automatic source archives do not contain the installer. Open `VIDEO_GUIDE.html` for the illustrated guide.
+- **Beta 6 and 6.1 users** can open the installed **Setup.exe → Check for updates**. Studio also checks daily at launch and asks before downloading. You can turn off these checks in Setup.
+- **For earlier betas or manual updates**, use the ZIP above. Extract it to a separate short folder such as `C:\Mocap7`, run the new **Setup.exe**, select the existing Studio folder and choose **Upgrade Mocap Studio**. Use **Browse** if needed. Your projects, captures, settings and compatible models stay in place. Run **Check setup** after upgrading.
+- **For a first install**, extract the entire ZIP to a short folder such as `C:\Mocap7`, run **Setup.exe** and choose a new installation folder. Follow [Capture from video](#capture-from-video) for the tools and models. Use **MSb7.zip** under Assets. GitHub’s automatic source archives do not contain the installer. Open `VIDEO_GUIDE.html` for the illustrated guide.
 
 ## Connect VR HOT and Control
 
 1. In Steam, select **VR HOT → Manage → Browse local files**. Use the folder containing `VR HOT.exe`, including on a custom Steam drive. Leave the game files in place.
 2. **Keep a working MelonLoader installation.** For a first install, extract the contents of `VRHOT-Mod/Prerequisites/MelonLoader-0.7.3-x64.zip` into the game folder so `version.dll` sits beside `VR HOT.exe`. Start the game once, let MelonLoader finish setup and close it. See `VRHOT-Mod/README.txt` for the .NET 6 Desktop Runtime, backup and rollback instructions.
-3. In **Setup → 4 Export and preview**, select that same game folder. With VR HOT closed, click **Install bundled game mod**. Setup backs up a different `Mods/MelonPhotoBooth.dll` before replacing it. Betas 5 and 6 use the same mod as 6.1. Clicking again leaves a matching DLL alone. Keep one copy of the mod. The bundled DLL’s SHA-256 starts with `5d70151eec49`. The full hash is in `VRHOT-Mod/README.txt`.
+3. In **Setup → 4 Export and preview**, select that same game folder. With VR HOT closed, click **Install bundled game mod**. Setup backs up a different `Mods/MelonPhotoBooth.dll` before replacing it. Install preview.14 even if you previously installed the game mod for beta 6.1. Clicking again leaves a matching DLL alone. Keep one copy of the mod. The bundled DLL’s SHA-256 starts with `6b7393a3d998`. The full hash is in `VRHOT-Mod/README.txt`.
 4. **Character preview** — After completing capture setup, click **Prepare character preview**, then **Check setup**. This uses Studio’s Python to prepare the local character reader.
 5. **Optional AI and speech** — Choose **Connect AI and voice** once. It links Control to the included Personality Lab and backs up an older connection. Keep Studio installed. Start VR HOT normally, enter a scene and open [PhotoBooth Control](http://127.0.0.1:12135/control) on the game PC. Choose **Start voice service**. Configure a model or provider for AI conversations. Manual animation playback and timeline editing work without this service.
 
