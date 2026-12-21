@@ -2,17 +2,26 @@
 
 Turn a video of one person into a motion you can edit, preview and play in VR HOT. Studio processes your footage on your PC.
 
-**[Download Community Beta 7.1 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.1/MSb7.1.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.1/MSb7.1.zip.sha256) · [Release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.7.1) · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
+**[Download Community Beta 7.2 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.2/MSb7.2.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.2/MSb7.2.zip.sha256) · [Release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.7.2) · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
 
-**You no longer need to install Living Actor separately.** The `MSb7.1.zip` download includes the PhotoBooth game mod, MelonLoader 0.7.3 x64 archive and Personality Lab service for Control. Use **Setup → 4 Export and preview** to install the mod and, if you want AI or speech, connect the service. First-time mod installation is optional.
+**You no longer need to install Living Actor separately.** The `MSb7.2.zip` download includes the PhotoBooth game mod, MelonLoader 0.7.3 x64 archive and Personality Lab service for Control. Use **Setup → 4 Export and preview** to install the mod and, if you want AI or speech, connect the service. First-time mod installation is optional.
 
 > **Coming from Living Actor?** Stop the old Personality Lab before switching. Start VR HOT normally through Steam in desktop or VR mode. An old Living Actor shortcut can put its older DLL back every time you launch. Retire that shortcut. If you must use an older launcher, add `-SkipInstall` to its command.
 
-## What's new in Beta 7.1
+## What's new in Beta 7.2
 
-**Studio upgrades now update an existing PhotoBooth mod.** Close VR HOT before upgrading. Setup checks the saved game folder, or the default Steam location if there is no saved choice. With MelonLoader in place, it backs up a recognised older DLL to `UserData/PhotoBooth/InstallBackups` inside the game folder and installs preview.14. If VR HOT was open, close it and reopen Studio or Setup to finish automatically.
+- **Find animations in chat.** In **AI & voice**, pause the character, enable **Search all playable solo animations for this character**, save and start the character again. Select one character in Control. Ask for a move such as “kneel down” or “play Slow dance”. The setting includes native game animations and installed solo mocap clips. The original selection becomes a favourites list. Leave full search off to keep a restricted list.
+- **Describe animations.** Load the character in a scene and click **Describe animations** in **AI & voice**. The game plays each solo clip on a hidden rig and measures posture, transitions and joint movement. Search those descriptions or open **Map for AI** to review them. Add your own notes to explain the intended use. Scan again when you change the library. The resulting index stays on your PC. The model receives descriptions of shortlisted clips when it chooses a motion.
+- **Replay by reference.** After a request, “play it again” can refer to the same character’s recent clip. If the reference is unclear, the character can ask which move to use.
+- **Adjust speed during playback.** Try “faster”, “slower”, “normal speed” or “1.5x” while the character's own animation is playing. The range is 0.1× to 2×. Manual and paired playback stay under their own controls. The game must confirm a change before Control reports success.
+- **Follow the conversation.** Control combines recent saved turns with game subtitles, joins split replies and lets you jump back to the latest line. Personal follow-ups encourage new details. Audio without text cannot appear in the transcript.
+- **Reimport split-bone FBXs.** The preview and export paths preserve separate pelvis and upper-neck animation. Rebuild old exports from the original FBX to pick up these channels. A static bone track stays static.
+- **Manage motions and updates.** Find the running version in Import & library. Move a motion to Trash and restore it later. This leaves original files and installed game copies alone. Setup can retry an interrupted update.
+- **Game stability.** Control backs off while the game is busy. Appearance loading checks for missing optional meshes. These changes do not establish the cause of every freeze, shading issue or crash.
 
-Beta 7 already included preview.14. If you installed it, there’s nothing more to do. Setup leaves missing, current and unrecognised DLLs alone. Use step 4 for a first install or to replace a custom build yourself.
+The search uses each actor's catalog, clip names and descriptions. Give unclear imports a descriptive name. The model can decline or find no match. Solo playback controls one actor. A matching animation cannot change clothing or guarantee physical contact.
+
+**Check the game version.** Setup backs up a recognised older DLL in `UserData/PhotoBooth/InstallBackups` and installs preview.19. For a missing or unrecognised DLL, use **Install bundled game mod** on step 4. Refresh Control and check for **v0.2.0-preview.19** beside the title.
 
 ## Also included from Beta 7
 
@@ -24,11 +33,11 @@ Beta 7 already included preview.14. If you installed it, there’s nothing more 
 
 ## Install or upgrade
 
-Finish any captures, back up important work and close Studio and VR HOT.
+Finish any captures, back up important work and close Studio, VR HOT and the old Personality Lab. If an update downloaded without installing, use the manual upgrade below.
 
-- **Beta 6, 6.1 and 7 users** can open the installed **Setup.exe → Check for updates**. Studio also checks daily at launch and asks before downloading. You can turn off these checks in Setup.
-- **For earlier betas or manual updates**, use the ZIP above. Extract it to a separate short folder such as `C:\Mocap71`, run the new **Setup.exe**, select the existing Studio folder and choose **Upgrade Mocap Studio**. Use **Browse** if needed. Your projects, captures, settings and compatible models stay in place. Run **Check setup** after upgrading.
-- **For a first install**, extract the entire ZIP to a short folder such as `C:\Mocap71`, run **Setup.exe** and choose a new installation folder. Follow [Capture from video](#capture-from-video) for the tools and models. Use **MSb7.1.zip** under Assets. GitHub’s automatic source archives do not contain the installer. Open `VIDEO_GUIDE.html` for the illustrated guide.
+- **Beta 6, 6.1, 7 and 7.1 users** can open the installed **Setup.exe → Check for updates**. Studio also checks daily at launch and asks before downloading. You can turn off these checks in Setup.
+- **For earlier betas or manual updates**, use the ZIP above. Extract it to a separate short folder such as `C:\Mocap72`, run the new **Setup.exe**, select the existing Studio folder and choose **Upgrade Mocap Studio**. Use **Browse** if needed. Your projects, captures, settings and compatible models stay in place. Run **Check setup** after upgrading.
+- **For a first install**, extract the entire ZIP to a short folder such as `C:\Mocap72`, run **Setup.exe** and choose a new installation folder. Follow [Capture from video](#capture-from-video) for the tools and models. Use **MSb7.2.zip** under Assets. GitHub’s automatic source archives do not contain the installer. Open `VIDEO_GUIDE.html` for the illustrated guide.
 
 ## Connect VR HOT and Control
 
