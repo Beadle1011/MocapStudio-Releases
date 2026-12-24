@@ -2,13 +2,27 @@
 
 Turn a video of one person into a motion you can edit, preview and play in VR HOT. Studio processes your footage on your PC.
 
-**[Download Community Beta 7.3 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.3/MSb7.3.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.3/MSb7.3.zip.sha256) · [Release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.7.3) · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
+**[Download Community Beta 7.4 for Windows x64](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.4/MSb7.4.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.4/MSb7.4.zip.sha256) · [Release notes](https://github.com/Beadle1011/MocapStudio-Releases/releases/tag/v0.1.0-beta.7.4) · [All releases](https://github.com/Beadle1011/MocapStudio-Releases/releases)
 
-**You no longer need to install Living Actor separately.** The `MSb7.3.zip` download includes PhotoBooth preview.22, FluidPools 1.6.4, the MelonLoader 0.7.3 x64 archive and Personality Lab service for Control. Use **Setup → 4 Export and preview** to install the mod and, if you want AI or speech, connect the service. First-time mod installation is optional.
+**You no longer need to install Living Actor separately.** The `MSb7.4.zip` download includes PhotoBooth preview.22, FluidPools 1.6.4, the MelonLoader 0.7.3 x64 archive and Personality Lab service for Control. Use **Setup → 4 Export and preview** to install the mod and, if you want AI or speech, connect the service. First-time mod installation is optional.
 
 > **Coming from Living Actor?** Stop the old Personality Lab before switching. Start VR HOT normally through Steam in desktop or VR mode. An old Living Actor shortcut can put its older DLL back every time you launch. Retire that shortcut. If you must use an older launcher, add `-SkipInstall` to its command.
 
-## What's new in Beta 7.3
+## What's new in Beta 7.4
+
+**Creator Tools** lets you export static rooms, props and skyboxes from Unity. In **Setup.exe → 1 Install**, choose **Creator Tools** for the files or **Creator guide** for the walkthrough. Both work directly from the extracted ZIP.
+
+**[Download Creator Tools only](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.4/Creator-Tools-7.4.zip)** · [SHA-256](https://github.com/Beadle1011/MocapStudio-Releases/releases/download/v0.1.0-beta.7.4/Creator-Tools-7.4.zip.sha256)
+
+For the standalone download, extract the ZIP and open `Creator Tools/CREATOR_GUIDE.html`. The exporter is in the adjacent `Editor` folder. You can skip Setup.
+
+1. Copy `tools\Creator Tools\Editor\PhotoBoothRoomExporter.cs` into `Assets\Editor` in your Unity project. Match the game’s Unity version. We tested 6000.3.18f1.
+2. Select a saved prefab or skybox material in the Project window and use the **PhotoBooth** menu to export it.
+3. In Control, open **Scene → Custom rooms** and import the ZIP. Select the imported room to load it, or use **Props, walls & sky** for individual objects and skies.
+
+The Studio player and game mods are unchanged from Beta 7.3. If you already have that version, you can use the Creator Tools folder directly without reinstalling the mods.
+
+## Features from Beta 7.3
 
 - **Remove motions from the right place.** In **My motions**, choose **Select** to move several search results to **Trash**. In **In game**, remove your imported copy and recover it under **Removed**. You can also right-click an imported motion on the timeline. These are separate actions. Your source video or FBX stays in place, and built-in game animations are protected.
 - **Give a character the lead.** In **Control → AI & voice → Character setup**, pause the character, enable **Lead sometimes**, allow speech and movement, save and start again. The character can start a conversation, turn toward you or choose a short solo clip during a lull. After two unanswered remarks, the character waits. You can keep a restricted clip list or enable full search.
@@ -43,9 +57,9 @@ The search uses each actor's catalog, clip names and descriptions. Give unclear 
 
 Finish any captures, back up important work and close Studio, VR HOT and the old Personality Lab. If an update downloaded without installing, use the manual upgrade below.
 
-- **Beta 6, 6.1, 7, 7.1 and 7.2 users** can open the installed **Setup.exe → Check for updates**. Studio also checks daily at launch and asks before downloading. You can turn off these checks in Setup.
-- **For earlier betas or manual updates**, use the ZIP above. Extract it to a separate short folder such as `C:\Mocap73`, run the new **Setup.exe**, select the existing Studio folder and choose **Upgrade Mocap Studio**. Use **Browse** if needed. Your projects, captures, settings and compatible models stay in place. Run **Check setup** after upgrading.
-- **For a first install**, extract the entire ZIP to a short folder such as `C:\Mocap73`, run **Setup.exe** and choose a new installation folder. Follow [Capture from video](#capture-from-video) for the tools and models. Use **MSb7.3.zip** under Assets. GitHub’s automatic source archives do not contain the installer. Open `VIDEO_GUIDE.html` for the illustrated guide.
+- **Beta 6, 6.1, 7, 7.1, 7.2 and 7.3 users** can open the installed **Setup.exe → Check for updates**. Studio also checks daily at launch and asks before downloading. You can turn off these checks in Setup.
+- **For earlier betas or manual updates**, use the ZIP above. Extract it to a separate short folder such as `C:\Mocap74`, run the new **Setup.exe**, select the existing Studio folder and choose **Upgrade Mocap Studio**. Use **Browse** if needed. Your projects, captures, settings and compatible models stay in place. Run **Check setup** after upgrading.
+- **For a first install**, extract the entire ZIP to a short folder such as `C:\Mocap74`, run **Setup.exe** and choose a new installation folder. Follow [Capture from video](#capture-from-video) for the tools and models. Use **MSb7.4.zip** under Assets. GitHub’s automatic source archives do not contain the installer. Open `VIDEO_GUIDE.html` for the illustrated guide.
 
 ## Connect VR HOT and Control
 
